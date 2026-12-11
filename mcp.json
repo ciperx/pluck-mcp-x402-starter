@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pluck": {
+      "type": "http",
+      "url": "https://plucklive.com/api/mcp",
+      "headers": {
+        "x-pluck-key": "${PLUCK_API_KEY}"
+      }
+    }
+  }
+}
